@@ -37,3 +37,11 @@ If the Banners don't appear in your app, probably it's a size problem. To solve 
         </Setter.Value>
     </Setter>
 </Style>`
+
+## Events for Banners
+Just in case you need, the Banner ads offer 4 events:
+
+AdsClicked		    When a user clicks on the ads
+AdsClosed		    When the user closes the ads
+AdsImpression	    Called when an impression is recorded for an ad.
+AdsOpened		    When the ads is opened
